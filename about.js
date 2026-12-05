@@ -6,7 +6,6 @@ const navLinks = document.getElementById("navLinks");
 
 let allProducts = [];
 
-// Update navbar according to login status
 function updateNavbar() {
     const currentUser = JSON.parse(localStorage.getItem("currentUser"));
 
@@ -29,7 +28,6 @@ function updateCartCount() {
     cartCount.textContent = totalItems;
 }
 
-// Fetch Products
 async function getApi() {
     try {
         const result = await fetch("https://dummyjson.com/products");
@@ -42,7 +40,6 @@ async function getApi() {
     }
 }
 
-// Display Products
 function displayProducts(products) {
     container.innerHTML = "";
 
@@ -67,7 +64,6 @@ function displayProducts(products) {
     });
 }
 
-// Search by product name or category
 function searchProducts() {
     const searchValue = searchInput.value.toLowerCase().trim();
     const filteredProducts = allProducts.filter((items) =>
@@ -80,7 +76,6 @@ function searchProducts() {
 searchBtn.addEventListener("click", searchProducts);
 searchInput.addEventListener("input", searchProducts);
 
-// Add product to cart
 function addToCart(product) {
     let cart = JSON.parse(localStorage.getItem("cart")) || [];
     const existingItem = cart.find((item) => item.id === product.id);
@@ -101,7 +96,6 @@ function addToCart(product) {
     updateCartCount();
 }
 
-// Handle product buttons and navbar logout
 container.addEventListener("click", (e) => {
     const button = e.target.closest("button");
     if (!button) return;
