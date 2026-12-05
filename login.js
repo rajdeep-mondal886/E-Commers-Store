@@ -9,16 +9,9 @@ myform.onsubmit=(e)=>{
     const passwordvalue=mypassword.value;
 
     const result=localStorage.getItem("mydb")
-    // console.log(result);
     
     const res=JSON.parse(result)||[]
 
-    // if(res.emailvalue==emailvalue && res.passwordvalue==passwordvalue){
-    //     alert("Login Successful....")
-    //     location.href="./home.html"
-    // }else{
-    //     alert("Invalid Cradentials...")
-    // }
     const user=res.find((data)=>{
         return data.emailvalue===emailvalue && data.passwordvalue===passwordvalue
     })
