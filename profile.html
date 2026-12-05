@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - ShopZone</title>
+    <link rel="stylesheet" href="./profile.css">
+</head>
+<body>
+    <nav class="simple-nav">
+        <a class="brand" href="./index.html">Shop<span>Zone</span></a>
+        <div>
+            <a href="./index.html">Home</a>
+            <a href="./cart.html">My Cart</a>
+        </div>
+    </nav>
+
+    <main class="profile-page">
+        <section class="profile-card">
+            <div class="avatar" id="avatar">U</div>
+            <h1>My Profile</h1>
+            <p class="muted">Your ShopZone account details</p>
+            <div class="profile-detail">
+                <span>Email Address</span>
+                <strong id="profileEmail">Loading...</strong>
+            </div>
+            <div class="profile-detail">
+                <span>Cart Items</span>
+                <strong id="profileCartCount">0</strong>
+            </div>
+            <a class="primary-link" href="./cart.html">View My Cart</a>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </section>
+    </main>
+
+    <script src="./profile.js"></script>
+</body>
+</html>
